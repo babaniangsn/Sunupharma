@@ -1,0 +1,42 @@
+<?php
+
+return [
+    'accepted' => 'Le champ :attribute doit être accepté.',
+    'array' => 'Le champ :attribute doit être un tableau.',
+    'boolean' => 'Le champ :attribute doit être vrai ou faux.',
+    'confirmed' => 'La confirmation du champ :attribute ne correspond pas.',
+    'date' => 'Le champ :attribute doit être une date valide.',
+    'email' => 'Le champ :attribute doit être une adresse électronique valide.',
+    'exists' => 'La valeur sélectionnée pour :attribute est invalide.',
+    'file' => 'Le champ :attribute doit être un fichier.',
+    'image' => 'Le champ :attribute doit être une image.',
+    'in' => 'La valeur sélectionnée pour :attribute est invalide.',
+    'integer' => 'Le champ :attribute doit être un nombre entier.',
+    'max' => [
+        'numeric' => 'Le champ :attribute ne peut pas dépasser :max.',
+        'file' => 'Le fichier :attribute ne peut pas dépasser :max kilo-octets.',
+        'string' => 'Le texte :attribute ne peut pas dépasser :max caractères.',
+        'array' => 'Le champ :attribute ne peut pas contenir plus de :max éléments.',
+    ],
+    'min' => [
+        'numeric' => 'Le champ :attribute doit être au moins égal à :min.',
+        'file' => 'Le fichier :attribute doit faire au moins :min kilo-octets.',
+        'string' => 'Le texte :attribute doit contenir au moins :min caractères.',
+        'array' => 'Le champ :attribute doit contenir au moins :min éléments.',
+    ],
+    'mimes' => 'Le champ :attribute doit être un fichier de type :values.',
+    'numeric' => 'Le champ :attribute doit être un nombre.',
+    'regex' => 'Le format du champ :attribute est invalide.',
+    'required' => 'Le champ :attribute est obligatoire.',
+    'same' => 'Le champ :attribute doit correspondre à :other.',
+    'string' => 'Le champ :attribute doit être une chaîne de caractères.',
+    'unique' => 'Cette valeur pour :attribute est déjà utilisée.',
+    'url' => 'Le format de :attribute est invalide.',
+    'attributes' => [
+        'name' => 'nom', 'email' => 'adresse électronique', 'password' => 'mot de passe',
+        'role' => 'rôle', 'phone' => 'téléphone', 'nom' => 'nom', 'prix' => 'prix',
+        'quantite' => 'quantité', 'quantity' => 'quantité', 'items' => 'articles',
+        'pharmacy_id' => 'pharmacie', 'medicament_id' => 'médicament', 'subject' => 'objet',
+        'message' => 'message', 'status' => 'statut', 'statut' => 'statut',
+    ],
+];
