@@ -29,6 +29,3 @@ php artisan migrate --seed
 php artisan serve
 ```
 
-Compte Super Admin initial généré par le Seeder :
-- **E-mail** : `admin@sunupharma.sn`
-- **Mot de passe** : `Password123!`
